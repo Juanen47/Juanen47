@@ -16,7 +16,7 @@ Mantengo infraestructuras seguras, vigiladas y bien documentadas, y en casa hago
 | Redes | Aruba 6200M y HP ProCurve con HPE Aruba Central, MikroTik, segmentación en más de 10 VLAN |
 | Sistemas y nube | Windows y Linux (Debian), Active Directory híbrido, Microsoft 365, Exchange Online, Azure |
 | Virtualización y copias | Proxmox VE con LXC, VMware vSphere, Veeam Backup & Replication, Acronis, restic |
-| Monitorización | Checkmk, OCS Inventory, Uptime Kuma, Healthchecks.io |
+| Monitorización | Zabbix, Checkmk, OCS Inventory, Healthchecks.io |
 | Telefonía IP | Centralita 3CX (VoIP/SIP), terminales Grandstream y Yealink |
 | Scripting | Bash, PowerShell y SQL |
 
