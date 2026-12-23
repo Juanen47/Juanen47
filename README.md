@@ -23,7 +23,7 @@ Mantengo infraestructuras seguras, vigiladas y bien documentadas, y en casa hago
 ### Proyectos
 
 - **[segwatch](https://github.com/Juanen47/segwatch)**: pruebas continuas de segmentación de red. Escribes en YAML qué red puede hablar con cuál y por qué puertos, unas sondas lo comprueban desde dentro de cada red y avisan si la realidad se separa de la política. Go, con informe HTML y exportación a Prometheus y Checkmk.
-- **Homelab**: un Intel NUC con Proxmox VE donde pruebo lo que luego aplico en el trabajo. Un solo puerto abierto (la VPN), copias diarias con copia cifrada fuera de casa, 2FA y vigilancia propia. [Ficha técnica](https://jelopez.link/homelab/).
+- **Homelab**: un Intel NUC con Proxmox VE donde pruebo lo que luego aplico en el trabajo. Ningún puerto abierto (acceso remoto con Tailscale), copias diarias con copia cifrada fuera de casa, 2FA y vigilancia propia. [Ficha técnica](https://jelopez.link/homelab/).
 - **Panel propio del homelab**: Python con FastAPI y HTMX sobre la API de Proxmox, con login scrypt + TOTP, CSP estricta y un rol con permisos mínimos. [Cómo lo hice](https://blog.jelopez.link/blog/panel-homelab-propio/).
 - **[web](https://github.com/Juanen47/web)** y **[blog](https://github.com/Juanen47/blog)**: mi portafolio y mi blog técnico, en Astro sobre Cloudflare Pages, sin cookies ni terceros, con CSP `default-src 'none'`, DNSSEC y DMARC en reject.
 
