@@ -29,11 +29,11 @@ Mantengo infraestructuras seguras, vigiladas y bien documentadas, y en casa hago
 
 ### Últimas entradas del blog
 
-<!-- BLOG-POST-LIST:START -->- [Zabbix en el homelab: agentes, Proxmox por API y una falsa alarma de memoria](https://blog.jelopez.link/blog/zabbix-monitorizacion-homelab/)
+<!-- BLOG-POST-LIST:START -->- [Tailscale: acceso remoto al homelab detrás de un CG-NAT](https://blog.jelopez.link/blog/tailscale-acceso-remoto-cg-nat/)
+- [Zabbix en el homelab: agentes, Proxmox por API y una falsa alarma de memoria](https://blog.jelopez.link/blog/zabbix-monitorizacion-homelab/)
 - [segwatch: comprobar que la segmentación de red sigue siendo la que crees](https://blog.jelopez.link/blog/segwatch-segmentacion-como-codigo/)
 - [Copia fuera de casa — restic cifrado en Cloudflare R2, por 0 €](https://blog.jelopez.link/blog/copia-fuera-de-casa-restic-r2/)
 - [Jellyfin — películas y series en el homelab, compartiendo carpeta con Nextcloud](https://blog.jelopez.link/blog/jellyfin-peliculas-series/)
-- [Un panel propio para el homelab &lpar;adiós, Homarr&rpar;](https://blog.jelopez.link/blog/panel-homelab-propio/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Formación
